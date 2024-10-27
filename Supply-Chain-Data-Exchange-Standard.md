@@ -1,0 +1,35 @@
+# **Supply Chain Data Exchange Standard (SC-DEX)**
+
+Welcome to the official documentation for the **Supply Chain Data Exchange Standard (SC-DEX)**. SC-DEX is an open data standard developed to streamline and enhance data exchange across supply chains, allowing organizations to better manage and share information on locations, relationships, and activities. Here, you’ll find a complete guide to understanding and implementing SC-DEX, including schema details, governance, extension possibilities, and community engagement. 
+
+Use the links below to explore each section in detail:
+
+---
+
+### **[1. Core Schema](./Core-Schema)**
+A foundational overview of the SC-DEX schema, explaining its structure, core components, and design principles for modeling supply chain locations, affiliations, and relationships.
+
+### **[2. Extensions for Use Cases](./Extensions-for-Use-Cases)**
+Guidance on adapting SC-DEX for specific supply chain contexts, featuring examples and instructions for creating custom extensions tailored to different industries and operational needs.
+
+### **[3. Governance Model](./Governance-Model)**
+An introduction to the governance framework that maintains the SC-DEX standard, outlining the roles, decision-making processes, and community participation in its ongoing development.
+
+### **[4. Development History](./Development-History)**
+A timeline and narrative of SC-DEX’s development, detailing key milestones, collaborations, and decisions that have shaped the standard.
+
+### **[5. Open Letter of Commitment](./Open-Letter-of-Commitment)**
+The open letter inviting organizations to commit to using SC-DEX, highlighting its purpose and providing instructions for those interested in joining the initiative.
+
+### **[6. Roadmap](./Roadmap)**
+A forward-looking view of SC-DEX’s strategic goals, upcoming features, and planned updates to ensure continued growth and relevance in the supply chain industry.
+
+### **[7. Implementation Tutorials](./Implementation-Tutorials)**
+Step-by-step tutorials for implementing SC-DEX, including setup guides, data mapping instructions, and best practices for seamless integration into existing systems.
+
+### **[8. FAQ and Troubleshooting](./FAQ-and-Troubleshooting)**
+Answers to frequently asked questions and solutions to common implementation challenges, offering quick support for new and existing users.
+
+---
+
+Each section offers essential information for effective use and participation in the SC-DEX ecosystem. Begin with the **Core Schema** to understand the standard’s structure, or jump directly to the **Implementation Tutorials** for practical guidance.
