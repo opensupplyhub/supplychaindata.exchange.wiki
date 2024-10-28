@@ -6,19 +6,19 @@ Use the links below to explore each section in detail:
 
 ---
 
-### **[1. Core Schema](./Core-Schema)**
+### **[1. Core Schema](https://github.com/opensupplyhub/supplychaindata.exchange.schema/wiki/1.-Core-Schema)**
 A foundational overview of the SC-DEX schema, explaining its structure, core components, and design principles for modeling supply chain locations, affiliations, and relationships.
 
-### **[2. Extensions for Use Cases](./Extensions-for-Use-Cases)**
+### **[2. Extensions for Use Cases](https://github.com/opensupplyhub/supplychaindata.exchange.schema/wiki/2.-Extensions-for-Use-Cases)**
 Guidance on adapting SC-DEX for specific supply chain contexts, featuring examples and instructions for creating custom extensions tailored to different industries and operational needs.
 
-### **[3. Governance Model](./Governance-Model)**
+### **[3. Governance Model](https://github.com/opensupplyhub/supplychaindata.exchange.schema/wiki/3.-Governance-Model)**
 An introduction to the governance framework that maintains the SC-DEX standard, outlining the roles, decision-making processes, and community participation in its ongoing development.
 
-### **[4. Development History](./Development-History)**
+### **[4. Development Process](https://github.com/opensupplyhub/supplychaindata.exchange.schema/wiki/4.-Development-Process)**
 A timeline and narrative of SC-DEX’s development, detailing key milestones, collaborations, and decisions that have shaped the standard.
 
-### **[5. Open Letter of Commitment](./Open-Letter-of-Commitment)**
+### **[5. Open Letter of Commitment](https://github.com/opensupplyhub/supplychaindata.exchange.schema/wiki/5.-Open-Letter-of-Commitment)**
 The open letter inviting organizations to commit to using SC-DEX, highlighting its purpose and providing instructions for those interested in joining the initiative.
 
 ### **[6. Roadmap](./Roadmap)**
