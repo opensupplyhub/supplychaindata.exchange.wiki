@@ -1,3 +1,4 @@
+
 # **Supply Chain Data Exchange Standard (SC-DEX)**
 
 Welcome to the official documentation for the **Supply Chain Data Exchange Standard (SC-DEX)**. SC-DEX is an open data standard developed to streamline and enhance data exchange across supply chains, allowing organizations to better manage and share information on locations, relationships, and activities. Here, you’ll find a complete guide to understanding and implementing SC-DEX, including schema details, governance, extension possibilities, and community engagement. 
@@ -29,6 +30,9 @@ Step-by-step tutorials for implementing SC-DEX, including setup guides, data map
 
 ### **[8. FAQ and Troubleshooting](https://github.com/opensupplyhub/supplychaindata.exchange/wiki/8.-FAQ-and-Troubleshooting)**
 Answers to frequently asked questions and solutions to common implementation challenges, offering quick support for new and existing users.
+
+### **[9. Brand Guidelines](https://github.com/opensupplyhub/supplychaindata.exchange.schema/wiki/Brand-Guidelines)**
+A comprehensive guide to the visual and verbal identity of SC-DEX. This page covers logo usage, color palettes, typography, messaging, and key definitions to ensure a consistent brand presence across all communications.
 
 ---
 
