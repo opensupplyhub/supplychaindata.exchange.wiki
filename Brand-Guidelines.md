@@ -90,16 +90,16 @@ SC-DEX (Supply Chain Data Exchange) is a machine-readable JSON data format for s
   - Use **Cool Gray** for text, sub-headings, or backgrounds.
 
 ### 3.2 Typography
-- **Primary Typeface:** Open Sans (Google Fonts)
-  - **Open Sans Bold** for headlines (H1, H2)
-  - **Open Sans Regular** for body text
-  - **Open Sans Italic** for emphasis
-- **Secondary Typeface (Optional):** Open Sans Mono
+- **Primary Typeface:** DM Sans (Google Fonts)
+  - **DM Sans Bold** for headlines (H1, H2)
+  - **DM Sans Regular** for body text
+  - **DM Sans Italic** for emphasis
+- **Secondary Typeface (Optional):** DM Sans Mono
   - For sub-headers or captions if additional hierarchy is needed.
 - **Usage Guidelines:**
-  - Headings should use **Open Sans Bold** (size depends on medium).
-  - Body copy: **Open Sans Regular** in Cool Gray or black (`#000000`).
-  - Captions: **Open Sans Mono** in black or orange.
+  - Headings should use **DM Sans Bold** (size depends on medium).
+  - Body copy: **DM Sans Regular** in Cool Gray or black (`#000000`).
+  - Captions: **DM Sans Mono** in black or orange.
   - Maintain consistent spacing (e.g., 1.2 line height for paragraphs).
 
 - **Example of Icon and Typography Usage:**
