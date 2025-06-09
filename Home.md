@@ -22,8 +22,8 @@ A timeline and narrative of SC-DEX’s development, detailing key milestones, co
 ### **[5. Open Letter of Commitment](https://github.com/opensupplyhub/supplychaindata.exchange.schema/wiki/5.-Open-Letter-of-Commitment)**
 The open letter inviting organizations to commit to using SC-DEX, highlighting its purpose and providing instructions for those interested in joining the initiative.
 
-### **[6. Future Roadmap](https://github.com/opensupplyhub/supplychaindata.exchange/wiki/6.-Future-Roadmap)**
-A forward-looking view of SC-DEX’s strategic goals, upcoming features, and planned updates to ensure continued growth and relevance in the supply chain industry.
+### **[6. Contributor Guidelines](https://github.com/opensupplyhub/supplychaindata.exchange/wiki/6.-Contributor-Guidelines)**
+A practical guide for how to contribute to SC-DEX—whether by proposing identifiers, building tools, piloting use cases, or shaping extensions. This section outlines how the community maintains the technical standard and previews how contributions will evolve as the pledge and network grow..
 
 ### **[7. Implementation Tutorials](https://github.com/opensupplyhub/supplychaindata.exchange/wiki/7.-Implementation-Tutorials)**
 Step-by-step tutorials for implementing SC-DEX, including setup guides, data mapping instructions, and best practices for seamless integration into existing systems.
