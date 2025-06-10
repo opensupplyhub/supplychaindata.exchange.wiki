@@ -31,9 +31,11 @@ Step-by-step tutorials for implementing SC-DEX, including setup guides, data map
 ### **[8. FAQ and Troubleshooting](https://github.com/opensupplyhub/supplychaindata.exchange/wiki/8.-FAQ-and-Troubleshooting)**
 Answers to frequently asked questions and solutions to common implementation challenges, offering quick support for new and existing users.
 
-### **[9. Brand Guidelines](https://github.com/opensupplyhub/supplychaindata.exchange.schema/wiki/Brand-Guidelines)**
+### **[Brand Guidelines](https://github.com/opensupplyhub/supplychaindata.exchange.schema/wiki/Brand-Guidelines)**
 A comprehensive guide to the visual and verbal identity of SC-DEX. This page covers logo usage, color palettes, typography, messaging, and key definitions to ensure a consistent brand presence across all communications.
 
+### **[Related Initiatives and Tools](https://github.com/opensupplyhub/supplychaindata.exchange/wiki/Related-Initiatives-&-Resources)**
+A living directory of transparency initiatives, identifier systems, and open-source tools that align with SC-DEX’s mission. This page helps contextualize the ecosystem and offers practical resources for implementation.
 ---
 
 Each section offers essential information for effective use and participation in the SC-DEX ecosystem. Begin with the **Core Schema** to understand the standard’s structure, or jump directly to the **Implementation Tutorials** for practical guidance.
