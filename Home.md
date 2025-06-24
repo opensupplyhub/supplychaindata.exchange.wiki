@@ -40,3 +40,5 @@ A living directory of transparency initiatives, identifier systems, and open-sou
 ---
 
 Each section offers essential information for effective use and participation in the SC-DEX ecosystem. Begin with the **Core Schema** to understand the standard’s structure, or jump directly to the **Implementation Tutorials** for practical guidance.
+
+For any questions, suggestions, or feedback, please email scdex@opensupplyhub.org
