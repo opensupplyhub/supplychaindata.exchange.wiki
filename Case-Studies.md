@@ -17,6 +17,8 @@ At the start, Matrix had their Tier 1 suppliers listed on Open Supply Hub, as we
 
 With a commitment to staying ahead of compliance requirements and aligning with best practices in ethical sourcing, Matrix worked with the SC-DEX team to create a repeatable process for tracing their supply chain with a lean, simple data schema. The result was a map of more than 30 Tier 2 suppliers, introduced a practical framework for continued supplier tracing, and highlighted the importance of standardized data in real-world supply chains.
 
+<img src="https://github.com/opensupplyhub/supplychaindata.exchange/blob/f9b50be8e1705c76df03ea8bf573e7936b2d8d66/website/tiermapping.png?raw=true" alt="tiermapping" width="60%">
+
 ---
 
 ### Starting Point: Tier 1 and a Spreadsheet
@@ -39,7 +41,13 @@ Matrix used the SC-DEX core schema to structure and exchange supplier data. The 
 - **Organizations** (e.g., company names, identifiers)  
 - **Affiliations** (e.g., "is supplier of" relationships)  
 
-The team began by distributing a simple data template to each Tier 1 supplier. Each was asked to provide details about their own suppliers (Tier 2), including names, addresses, and—if known—any organizational identifiers. We also asked for contact information (email or phone number) to be able to then repeat the ask for Tier 3 and beyond.
+The team began by distributing a simple data template to each Tier 1 supplier. Each was asked to provide details about their own suppliers (Tier 2), including names, addresses, and—if known—any organizational identifiers. 
+
+<img src="https://github.com/opensupplyhub/supplychaindata.exchange/blob/f9b50be8e1705c76df03ea8bf573e7936b2d8d66/website/datatemplate1.png" alt="datatemplate1" width="60%">
+
+
+We also asked for contact information (email or phone number) to be able to then repeat the ask for Tier 3 and beyond.
+<img src="https://github.com/opensupplyhub/supplychaindata.exchange/blob/f9b50be8e1705c76df03ea8bf573e7936b2d8d66/website/datatemplate2.png" alt="datatemplate2" width="60%">
 
 One supplier declined to share this information at the time. This was completely acceptable within the SC-DEX model, which is designed to also work with closed or permissioned data. Even privately held data may be formatted in SC-DEX so that, if made open in the future, it’s immediately interoperable without requiring reformatting.
 
@@ -49,7 +57,11 @@ One supplier declined to share this information at the time. This was completely
 
 Once supplier data was collected, it was easily converted from spreadsheet format into SC-DEX’s machine-readable JSON format using a [CSV-to-JSON converter tool](https://vasgat.github.io/csv-to-dex/) developed by Vasiliki Gkatziaki. This minimized the manual work typically associated with formatting data and ensured accuracy and consistency.
 
+![CSVtoJSONconverter](https://github.com/opensupplyhub/supplychaindata.exchange/blob/f9b50be8e1705c76df03ea8bf573e7936b2d8d66/website/csvtojson.gif)
+
 The output was a clean, extensible dataset that mapped over 30 Tier 2 supplier locations.
+
+<img src="https://github.com/opensupplyhub/supplychaindata.exchange/blob/f9b50be8e1705c76df03ea8bf573e7936b2d8d66/website/csvtojsonmap.png" alt="csvtojsonmapping" width="60%">
 
 ---
 
